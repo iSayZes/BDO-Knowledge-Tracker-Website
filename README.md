@@ -1,5 +1,7 @@
 # BDO Knowledge Tracker
 
+> **This project is archived.** Use [BDO PAZ Browser](https://github.com/iSayZes/BDO-PAZ-Browser) instead, which also has a Knowledge Tracker.
+
 An interactive map and knowledge tracker for Black Desert Online.
 
 **Live site:** https://isayzes.github.io/BDO-Knowledge-Tracker-Website/
